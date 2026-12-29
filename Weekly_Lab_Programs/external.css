@@ -1,0 +1,15 @@
+body{
+font: 15px 'Helvetica Neue', 'Lucida Grande', 'Arial';
+background: #ECE9E9; 
+color: #555;
+} 
+h1{
+ font-size: 25px;
+ color:#f34202eb ;
+}
+p{
+    font-size: 12px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #1041bbbb;
+
+}

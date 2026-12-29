@@ -1,0 +1,15 @@
+<html> 
+<head> 
+<title>Keyboard Event Example</title> 
+</head> 
+<body> 
+<h2>Press any key and see the keycode</h2> 
+<p id="keycodeDisplay"></p> 
+<script> 
+document.addEventListener("keydown", function(event) 
+{ 
+document.getElementById("keycodeDisplay").innerHTML = "Keycode: " 
++ event.keyCode; }); 
+</script> 
+</body> 
+</html> 
